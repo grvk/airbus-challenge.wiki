@@ -14,8 +14,6 @@ Trainer:
   * Stores how long it took to execute the iteration/epoch
   * Allows to choose parameter update techniques
   * Saves back-up every X epochs (configurable): must save history of train and val losses as well as parameters.
-  * Save a dictionary of images it used for training (especially, since a subset could have been used)
-
 
 Notes:
 * Before training each model, it needs to be overfit on a small subset of data: 900 images with ships, 900 without, and 200 for validation (100 with ships and 100 without)
