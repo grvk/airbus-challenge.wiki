@@ -39,5 +39,20 @@ Models:
   * To train on the whole train data set or just the one with ships only?
 * Modify VGG-16 to work with bigger resolutions, and try to perform segmentation with it
 
+Presentation Slides:
+* Introduce the dataset and the problem
+* Tell the best public results by others
+* Goals
+
+Goals
+* Two potential approaches:
+  * Segment
+  * Classify > Segment
+    * Input image > classify whether it has a ship or not > if not we're done; if it has, feed to segmentation model
+    * How do we train the segmentation model in this case? Do we train it on whole dataset (with ships and without) or do we just train it on the dataset with ships only?
+
+
+
+
 
 
