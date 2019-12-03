@@ -30,6 +30,7 @@ Models:
 * _Draw a conclusion whether training from scratch helped_
 * Use the best way to train VGG16 for classification (whether from scratch or using pre-trained ImageNet; with augmented data or not). ** Store this classifier **
 * Reuse the classifier above. Fine tune it, and train for segmentation **only** on the images with ships (not sure yet whether to use augmented data or not. Depends on the earlier results)
+  * Based on the obtained results consider whether reusing a classifier trained on the images without ships defeats the purpose of training the segmentation model on the ships only
 * Compare results between best solo FCN and combination of the classifier + FCN
 * Train ResNet50 and ResNet101 to classify images (not sure yet whether to use pre-trained models on ImageNet or not)
 * Compare classification accuracy between ResNet's and stored best VGG16 classifier
@@ -45,12 +46,14 @@ Presentation Slides:
 * Goals
 
 Goals
-* Two potential approaches:
+* Two potential approaches. Evaluate them:
   * Segment
   * Classify > Segment
     * Input image > classify whether it has a ship or not > if not we're done; if it has, feed to segmentation model
     * How do we train the segmentation model in this case? Do we train it on whole dataset (with ships and without) or do we just train it on the dataset with ships only?
-
+* Evaluate whether data augmentation helps. Especially in case of scaling
+* Considering we have enough data, does training from scratch help or not?
+* Does training on data with ships only give different results compared to training on the data with and without ships? 
 
 
 
