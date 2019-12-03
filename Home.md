@@ -1,1 +1,1 @@
-Welcome to the airbus-challenge wiki!
+[Rough Plan](https://github.com/grvk/airbus-challenge/wiki/Plan)
